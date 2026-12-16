@@ -1,0 +1,101 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple and simplicial",
+      "id": "simple",
+      "lean_fragment": "∀ V ∈ faces316 S 0, incident316 S V (d-1) = d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "simplicial polytopes",
+      "id": "simplicial",
+      "lean_fragment": "∀ F ∈ faces316 S (d-1), incident316 S F 0 = d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ g $-theorem",
+      "id": "symmetry",
+      "lean_fragment": "∀ j ≤ d, h j = h (d-j)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "complete description",
+      "id": "order",
+      "lean_fragment": "∀ a ∈ M, ∀ b : Fin m → ℕ, b ≤ a → b ∈ M",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "simple and simplicial",
+      "id": "reverse",
+      "lean_fragment": "gCriterion316 d (fun i => f (d-1-i))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+  "reading": {
+    "en": {
+      "contribution": "The criterion describes all realizable vectors for these two classes in each positive dimension.",
+      "credit": "Louis J. Billera and Carl W. Lee proved sufficiency and Richard P. Stanley proved necessity for McMullen’s characterization. Polarity supplies the simple case.",
+      "motivation": "Symmetry recovers the second half of the coefficients. Monomial divisibility constrains the first half.",
+      "statement": "For $d\\ge1$, a nonnegative integer vector $(f_0,\\ldots,f_{d-1})$ occurs for a simplicial convex $d$-polytope exactly when its $h$-vector is symmetric and its $g$-vector is an M-vector. For a simple convex polytope apply the same test to the reversed face vector.",
+      "title": "The g-theorem for simplicial and simple polytopes"
+    },
+    "zh": {
+      "contribution": "这一判据在每个正维数都刻画了这两类多胞体的全部可实现向量。",
+      "credit": "Louis J. Billera 和 Carl W. Lee 证明了 McMullen 刻画的充分性，Richard P. Stanley 证明了必要性。简单情形由极性对偶得到。",
+      "motivation": "对称性恢复后一半系数，单项式的整除关系约束前一半。",
+      "statement": "设 $d\\ge1$。非负整数向量 $(f_0,\\ldots,f_{d-1})$ 是某个单纯凸 $d$ 维多胞体的面数向量，当且仅当其 $h$ 向量对称且 $g$ 向量为 M 向量。简单凸多胞体的判据是将面数向量倒序后应用同一检验。",
+      "title": "单纯多胞体与简单多胞体的 g 定理"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-061628-A11C-FaceVectorCriterionForSimplicialAndSimplePolytopes",
+  "review_scope": {
+    "boundary_cases": "In dimension one the facets are vertices. The zero exponent vector is allowed with zero variables.",
+    "correspondence": {
+      "conclusion": "Each of the two classes has a necessary and sufficient criterion.",
+      "correspondence": "Agreement on every integer determines a polynomial. Filtering by total degree gives the M-vector through half the dimension. Discarding higher degrees preserves closure under divisors. Duality reverses the list of proper face counts.",
+      "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. The partial order on exponent vectors is divisibility. The empty face supplies the leading power. The condition for degree zero forces h zero to equal one.",
+      "hypotheses": "Only the first d entries of the input function are used.",
+      "reviewer": "site-review-FbqIhbdtYWk6OVZfNMKQej2BJQKYkLjNdM1i3n8Let4",
+      "scope": "The discussion names the g-theorem in the context of four dimensions. Its general statement specializes by taking d equal to four.",
+      "source_statement": "For $d\\ge1$, a nonnegative integer vector $(f_0,\\ldots,f_{d-1})$ occurs for a simplicial convex $d$-polytope exactly when its $h$-vector is symmetric and its $g$-vector is an M-vector. For a simple convex polytope apply the same test to the reversed face vector."
+    },
+    "dependencies": "Finite exponent vectors, integer polynomial evaluation and face incidence.",
+    "domains": "Positive dimensions and natural face counts indexed below the dimension.",
+    "nonvacuity": "A simplex has every h-entry one. Its monomial family consists only of the unit.",
+    "preparer": "site-publication-30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+    "reviewer": "site-review-FbqIhbdtYWk6OVZfNMKQej2BJQKYkLjNdM1i3n8Let4",
+    "source_sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
+    "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Louis J. Billera",
+      "Carl W. Lee",
+      "Richard P. Stanley"
+    ],
+    "locator": "Open Problem Garden, node 316, Discussion, g-theorem",
+    "path": "README.md",
+    "prior_credit": "Louis J. Billera and Carl W. Lee proved sufficiency and Richard P. Stanley proved necessity for McMullen’s characterization. Polarity supplies the simple case.",
+    "revision": "30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+    "sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109"
+  },
+  "source_digest": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
+  "sources": {
+    "README.md": {
+      "sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.LinearAlgebra.Dimension.Finrank\n\nabbrev Pt316 (d : ℕ) := Fin d → ℝ\n\nnoncomputable def dim316 {d : ℕ} (S : Finset (Pt316 d)) : ℕ :=\n  Module.finrank ℝ (vectorSpan ℝ (S : Set (Pt316 d)))\n\ndef supporting316 {d : ℕ} (S T : Finset (Pt316 d)) : Prop :=\n  T.Nonempty ∧ ∃ L : Pt316 d →ₗ[ℝ] ℝ, ∃ a : ℝ,\n    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)\n\nnoncomputable def faces316 {d : ℕ} (S : Finset (Pt316 d)) (k : ℕ) :\n    Finset (Finset (Pt316 d)) := by\n  classical\n  exact S.powerset.filter fun T => supporting316 S T ∧ dim316 T = k\n\nnoncomputable def f316 {d : ℕ} (S : Finset (Pt316 d)) (k : ℕ) : ℕ :=\n  (faces316 S k).card\n\nnoncomputable def incident316 {d : ℕ} (S T : Finset (Pt316 d)) (k : ℕ) : ℕ := by\n  classical\n  exact ((faces316 S k).filter fun U => U ⊆ T ∨ T ⊆ U).card\n\ndef gCriterion316 (d : ℕ) (f : ℕ → ℕ) : Prop :=\n  ∃ h : ℕ → ℤ,\n    (∀ t : ℤ, (t - 1)^d + ∑ i ∈ Finset.range d, (f i : ℤ) * (t - 1)^(d - 1 - i) =\n      ∑ j ∈ Finset.range (d+1), h j * t^(d-j)) ∧\n    (∀ j ≤ d, h j = h (d-j)) ∧\n    ∃ m : ℕ, ∃ M : Finset (Fin m → ℕ),\n      (0 : Fin m → ℕ) ∈ M ∧\n      (∀ a ∈ M, ∀ b : Fin m → ℕ, b ≤ a → b ∈ M) ∧\n      (∀ a ∈ M, ∑ k, a k ≤ d / 2) ∧\n      ∀ j ≤ d / 2, h j - (if j = 0 then 0 else h (j-1)) =\n        (((M.filter fun a => ∑ k, a k = j).card : ℕ) : ℤ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (d : ℕ), 1 ≤ d → ∀ f : ℕ → ℕ,\n    ((∃ S : Finset (Pt316 d), dim316 S = d ∧\n       (∀ i < d, f316 S i = f i) ∧\n       ∀ F ∈ faces316 S (d-1), incident316 S F 0 = d) ↔ gCriterion316 d f) ∧\n    ((∃ S : Finset (Pt316 d), dim316 S = d ∧\n       (∀ i < d, f316 S i = f i) ∧\n       ∀ V ∈ faces316 S 0, incident316 S V (d-1) = d) ↔\n       gCriterion316 d (fun i => f (d-1-i)))",
+    "state": "preparing",
+    "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f"
+  },
+  "target_id": "proposition"
+}
