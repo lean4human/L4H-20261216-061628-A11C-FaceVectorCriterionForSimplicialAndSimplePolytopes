@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a segment the symmetric coefficients are both one and only degree zero is tested.",
+      "clause": "simple",
+      "conclusion": "The integer polynomial identity fixes the h coefficients.",
+      "definitions": "Vertex incidence with exactly d facets expresses simplicity.",
+      "dependencies": "Integer first differences count monomials through half the dimension.",
+      "hypotheses": "The same test applies after reversal in the simple case.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "The dimension is positive and only the initial proper face counts matter.",
+      "scope_and_credit": "Theorem 1.3 of 1411.0987v1 gives both directions for simplicial boundaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a segment the symmetric coefficients are both one and only degree zero is tested.",
+      "clause": "simplicial",
+      "conclusion": "The integer polynomial identity fixes the h coefficients.",
+      "definitions": "Exactly d vertices in each facet expresses simpliciality.",
+      "dependencies": "Integer first differences count monomials through half the dimension.",
+      "hypotheses": "The same test applies after reversal in the simple case.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "The dimension is positive and only the initial proper face counts matter.",
+      "scope_and_credit": "Theorem 1.3 of 1411.0987v1 gives both directions for simplicial boundaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a segment the symmetric coefficients are both one and only degree zero is tested.",
+      "clause": "symmetry",
+      "conclusion": "The integer polynomial identity fixes the h coefficients.",
+      "definitions": "The coefficient vector agrees with its reflection about the middle.",
+      "dependencies": "Integer first differences count monomials through half the dimension.",
+      "hypotheses": "The same test applies after reversal in the simple case.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "The dimension is positive and only the initial proper face counts matter.",
+      "scope_and_credit": "Theorem 1.3 of 1411.0987v1 gives both directions for simplicial boundaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a segment the symmetric coefficients are both one and only degree zero is tested.",
+      "clause": "order",
+      "conclusion": "The integer polynomial identity fixes the h coefficients.",
+      "definitions": "Monomial exponents are closed under componentwise decrease.",
+      "dependencies": "Integer first differences count monomials through half the dimension.",
+      "hypotheses": "The same test applies after reversal in the simple case.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "The dimension is positive and only the initial proper face counts matter.",
+      "scope_and_credit": "Theorem 1.3 of 1411.0987v1 gives both directions for simplicial boundaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a segment the symmetric coefficients are both one and only degree zero is tested.",
+      "clause": "reverse",
+      "conclusion": "The integer polynomial identity fixes the h coefficients.",
+      "definitions": "Reversing the proper indices implements the polar correspondence.",
+      "dependencies": "Integer first differences count monomials through half the dimension.",
+      "hypotheses": "The same test applies after reversal in the simple case.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "The dimension is positive and only the initial proper face counts matter.",
+      "scope_and_credit": "Theorem 1.3 of 1411.0987v1 gives both directions for simplicial boundaries.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c8afa7431629388dfde2f2b693f5a4001fc35b3deecf4350ea0c824b02091a07",
+  "repository": "lean4human/L4H-20261216-061628-A11C-FaceVectorCriterionForSimplicialAndSimplePolytopes",
+  "reviewer_operation": "site-review-FbqIhbdtYWk6OVZfNMKQej2BJQKYkLjNdM1i3n8Let4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The integer polynomial identity fixes the h coefficients. Symmetry and the successive differences through half the dimension recover the whole h vector. Downward closure gives a monomial order ideal, and polarity reverses the proper face counts. This agrees with Theorem 1.3 of 1411.0987v1.",
+  "source_digest": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
+  "target_id": "proposition"
+}
