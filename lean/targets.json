@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-061628-A11C-FaceVectorCriterionForSimplicialAndSimplePolytopes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f",
+      "source": {
+        "revision": "30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+        "path": "README.md",
+        "sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
+        "authors": [
+          "Louis J. Billera",
+          "Carl W. Lee",
+          "Richard P. Stanley"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, g-theorem",
+        "prior_credit": "Louis J. Billera and Carl W. Lee proved sufficiency and Richard P. Stanley proved necessity for McMullen’s characterization. Polarity supplies the simple case."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $d\\ge1$, a nonnegative integer vector $(f_0,\\ldots,f_{d-1})$ occurs for a simplicial convex $d$-polytope exactly when its $h$-vector is symmetric and its $g$-vector is an M-vector. For a simple convex polytope apply the same test to the reversed face vector.",
+          "title": "The g-theorem for simplicial and simple polytopes",
+          "value": "The criterion describes all realizable vectors for these two classes in each positive dimension."
+        },
+        "zh": {
+          "statement": "设 $d\\ge1$。非负整数向量 $(f_0,\\ldots,f_{d-1})$ 是某个单纯凸 $d$ 维多胞体的面数向量，当且仅当其 $h$ 向量对称且 $g$ 向量为 M 向量。简单凸多胞体的判据是将面数向量倒序后应用同一检验。",
+          "title": "单纯多胞体与简单多胞体的 g 定理",
+          "value": "这一判据在每个正维数都刻画了这两类多胞体的全部可实现向量。"
+        }
+      }
+    }
+  }
 }
