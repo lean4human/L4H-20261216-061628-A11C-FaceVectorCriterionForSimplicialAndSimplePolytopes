@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f",
-      "source": {
-        "revision": "30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
-        "path": "README.md",
-        "sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
-        "authors": [
-          "Louis J. Billera",
-          "Carl W. Lee",
-          "Richard P. Stanley"
-        ],
-        "locator": "Open Problem Garden, node 316, Discussion, g-theorem",
-        "prior_credit": "Louis J. Billera and Carl W. Lee proved sufficiency and Richard P. Stanley proved necessity for McMullen’s characterization. Polarity supplies the simple case."
-      },
       "reading": {
         "en": {
           "statement": "For $d\\ge1$, a nonnegative integer vector $(f_0,\\ldots,f_{d-1})$ occurs for a simplicial convex $d$-polytope exactly when its $h$-vector is symmetric and its $g$-vector is an M-vector. For a simple convex polytope apply the same test to the reversed face vector.",
@@ -37,7 +23,45 @@
           "title": "单纯多胞体与简单多胞体的 g 定理",
           "value": "这一判据在每个正维数都刻画了这两类多胞体的全部可实现向量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "In dimension one the facets are vertices. The zero exponent vector is allowed with zero variables.",
+        "correspondence": {
+          "conclusion": "Each of the two classes has a necessary and sufficient criterion.",
+          "correspondence": "Agreement on every integer determines a polynomial. Filtering by total degree gives the M-vector through half the dimension. Discarding higher degrees preserves closure under divisors. Duality reverses the list of proper face counts.",
+          "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. The partial order on exponent vectors is divisibility. The empty face supplies the leading power. The condition for degree zero forces h zero to equal one.",
+          "hypotheses": "Only the first d entries of the input function are used.",
+          "reviewer": "site-review-FbqIhbdtYWk6OVZfNMKQej2BJQKYkLjNdM1i3n8Let4",
+          "scope": "The discussion names the g-theorem in the context of four dimensions. Its general statement specializes by taking d equal to four.",
+          "source_statement": "For $d\\ge1$, a nonnegative integer vector $(f_0,\\ldots,f_{d-1})$ occurs for a simplicial convex $d$-polytope exactly when its $h$-vector is symmetric and its $g$-vector is an M-vector. For a simple convex polytope apply the same test to the reversed face vector."
+        },
+        "dependencies": "Finite exponent vectors, integer polynomial evaluation and face incidence.",
+        "domains": "Positive dimensions and natural face counts indexed below the dimension.",
+        "evidence": {
+          "audit_sha256": "8d982d2970d2b247f6c85cb10d225e1c963bbb2bb0f02c79f6dd4c23559326be",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c8afa7431629388dfde2f2b693f5a4001fc35b3deecf4350ea0c824b02091a07"
+        },
+        "nonvacuity": "A simplex has every h-entry one. Its monomial family consists only of the unit.",
+        "preparer": "site-publication-30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+        "reviewer": "site-review-FbqIhbdtYWk6OVZfNMKQej2BJQKYkLjNdM1i3n8Let4",
+        "source_sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109",
+        "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f"
+      },
+      "source": {
+        "authors": [
+          "Louis J. Billera",
+          "Carl W. Lee",
+          "Richard P. Stanley"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, g-theorem",
+        "path": "README.md",
+        "prior_credit": "Louis J. Billera and Carl W. Lee proved sufficiency and Richard P. Stanley proved necessity for McMullen’s characterization. Polarity supplies the simple case.",
+        "revision": "30b98c599d4d7dbb82fa5f1e60c2b496793b4a97",
+        "sha256": "9b40dae585d1e8417da4359072d90d1c0535756e39d4d87a8dc77908bdc65109"
+      },
+      "state": "ready",
+      "target_digest": "d44d84f7a4b46da72d6707ea5436a4dc9f2cfd8982016024e9e0228c3422f33f"
     }
   }
 }
